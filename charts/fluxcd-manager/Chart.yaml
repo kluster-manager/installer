@@ -2,8 +2,8 @@ apiVersion: v2
 name: fluxcd-manager
 description: Installs FluxCD in managed clusters
 type: application
-version: v2026.9.18
-appVersion: v0.0.11
+version: v2026.12.22
+appVersion: v0.0.12
 home: https://open-cluster-management.io
 sources:
 - https://github.com/kluster-manager/installer
